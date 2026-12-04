@@ -1,0 +1,20 @@
+# Java / Maven
+**/target/
+*.class
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Environment and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Logs
+*.log
